@@ -1,43 +1,45 @@
 <div align="center">
 
-<img src="./dragon-header.svg" alt="Red pixel dragon breathing fire, with baby dragons typing the description" width="100%"/>
+<img src="./dragon-header.svg" alt="A realistic red dragon in flight breathing fire, while a small dragon writes this profile with fire" width="100%"/>
 
-**Founder @ [Kora Cloud](https://koracloud.com.br) · Building cloud infrastructure**
+**Software · Infrastructure · Digital products**
 
-Bahia, Brazil · [koracloud.com.br](https://koracloud.com.br) · contato@koracloud.com.br
+Bahia, Brazil · Founder @KoraCloud
 
 </div>
 
 ---
 
-I build the infrastructure behind companies that can't afford to go down.
+I build software, systems, and digital products — from the interface people use
+to the infrastructure that keeps everything running.
 
-At **Kora Cloud**, we run VPS and cloud servers with isolated containers and
-one-click deploys — so clients put their systems online without configuring
-servers, and keep them online without babysitting them.
+My work sits where product, engineering, and operations meet: designing useful
+tools, automating repetitive work, and making complex systems simpler to run.
 
-### What I work on
+### What I build
 
-- **Cloud & VPS infrastructure** — servers that are fast, predictable, and monitored
-- **Isolated containers** — every client in their own container, deployed in one click
-- **Automation** — atendimento and business processes that run themselves
-- **WhatsApp for business** — official API integrations for companies
-- **Domains & professional email** — the full presence, set up right
-
-### Stack
-
-`Linux` · `Docker` · `Coolify` · `Traefik` · `Node.js` · `TypeScript` · `Next.js`
+- **Software products** — web applications, dashboards, and internal tools
+- **Infrastructure** — Linux servers, containers, deploys, and monitoring
+- **Automation** — workflows that remove manual, repetitive work
+- **Integrations** — APIs and services connected into reliable systems
+- **Experiments** — prototypes, side projects, and ideas worth testing
 
 ### Currently
 
-- Building **Kora Cloud** — cloud infrastructure from Brazil's Northeast
-- Shipping container platforms clients can deploy to in one click
-- Automating support and sales flows for small businesses
+- Building **@KoraCloud**, my cloud infrastructure company
+- Developing products and platforms for real-world operations
+- Exploring better ways to deploy, automate, and scale software
+
+### Stack
+
+`Linux` · `Docker` · `Node.js` · `TypeScript` · `Next.js` · `Coolify` · `Traefik`
 
 ---
 
 <div align="center">
 
-*Infrastructure that stays up. No workarounds, no drama.*
+*Build it. Ship it. Keep it running.*
+
+[koracloud.com.br](https://koracloud.com.br) · contato@koracloud.com.br
 
 </div>
